@@ -1,0 +1,1 @@
+print("This is the first project for Comp 576 - Introduction to Deep Learning")
